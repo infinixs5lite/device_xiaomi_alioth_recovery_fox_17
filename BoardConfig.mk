@@ -6,7 +6,7 @@
 #
 
 DEVICE_PATH := device/xiaomi/alioth
-OF_MAINTAINER := SANJI
+
 # Architecture
 TARGET_ARCH := arm64
 TARGET_ARCH_VARIANT := armv8-2a
@@ -135,7 +135,7 @@ TARGET_SYSTEM_PROP += $(DEVICE_PATH)/system.prop
 TARGET_VENDOR_PROP += $(DEVICE_PATH)/vendor.prop
 
 # Theme ui 
-TW_CUSTOM_THEME := $(DEVICE_PATH)/theme/
+TW_CUSTOM_THEME := $(DEVICE_PATH)/theme/ui
 
 # Recovery
 BOARD_HAS_LARGE_FILESYSTEM := true

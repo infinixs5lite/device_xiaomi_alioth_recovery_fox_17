@@ -134,10 +134,6 @@ BOARD_QTI_DYNAMIC_PARTITIONS_PARTITION_LIST := system product odm system_ext ven
 TARGET_SYSTEM_PROP += $(DEVICE_PATH)/system.prop
 TARGET_VENDOR_PROP += $(DEVICE_PATH)/vendor.prop
 
-# Theme ui 
-TW_CUSTOM_THEME := $(DEVICE_PATH)/recovery/root/theme/ui/ui.xml
-TW_CUSTOM_THEME := $(DEVICE_PATH)/recovery/root/theme/ui/ui.xml
-
 # Recovery
 BOARD_HAS_LARGE_FILESYSTEM := true
 TARGET_RECOVERY_PIXEL_FORMAT := RGBX_8888
@@ -196,7 +192,6 @@ SHRP_EXPRESS := true
 SHRP_EXPRESS_USE_DATA := true
 SHRP_DARK := true
 SHRP_FLASH_MAX_BRIGHTNESS := 300
-SHRP_NO_SAR_AUTOMOUNT := true
 SHRP_LITE := false
 SHRP_OFFICIAL := true
 TW_INCLUDE_TWRP_CMD := true

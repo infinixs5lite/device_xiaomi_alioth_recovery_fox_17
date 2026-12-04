@@ -172,6 +172,7 @@ TARGET_USES_LOGD := true
 TW_EXCLUDE_APEX := true
 TW_SUPPORT_INPUT_AIDL_HAPTICS := true
 TW_USE_MODEL_HARDWARE_ID_FOR_DEVICE_ID := true
+TW_USE_EXTERNAL_STORAGE := true
 
 # Skyhawk Specific Flags
 SHRP_DEVICE_CODE := alioth
@@ -200,6 +201,7 @@ SHRP_FLASH := 1
 SHRP_CUSTOM_FLASHLIGHT := true
 SHRP_FONP_1 := sys/devices/platform/flashlights_ocp8132/torch_brightness
 SHRP_FONP_2 := sys/devices/platform/flashlights_ocp8132/torch_brightness
+SHRP_USE_EXTERNAL_STORAGE := true
 
 # SHRP Addons
 SHRP_SKIP_DEFAULT_ADDON_1 := true

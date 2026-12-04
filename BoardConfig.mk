@@ -150,7 +150,7 @@ BUILD_BROKEN_ELF_PREBUILT_PRODUCT_COPY_FILES := true
 BUILD_BROKEN_MISSING_REQUIRED_MODULES := true # may not really be needed
 
 # Configuration
-TW_THEME := portrait_hdpi
+TW_THEME := landscape_hdpi
 RECOVERY_SDCARD_ON_DATA := true
 TW_FORCE_CPUINFO_FOR_DEVICE_ID := true
 TARGET_RECOVERY_QCOM_RTC_FIX := true

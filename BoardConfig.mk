@@ -178,6 +178,8 @@ TW_USE_EXTERNAL_STORAGE := true
 
 -include $(DEVICE_PATH)/BoardConfigSHRP.mk
 
+TARGET_BOARDCONFISHRP := $(DEVICE_PATH)/BoardConfigSHRP.mk
+
 # Device Version 
 TW_DEVICE_VERSION := KELVIN | ALIOTH 
 

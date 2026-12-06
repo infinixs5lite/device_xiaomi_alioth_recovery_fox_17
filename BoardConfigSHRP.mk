@@ -34,6 +34,7 @@ TW_USE_EXTERNAL_STORAGE := true
 
 # Dark theme
 SHRP_DARK := true
+SHRP_INCLUDE_DARK_THEME := true
 
 # SHRP Addons
 SHRP_SKIP_DEFAULT_ADDON_1 := true

@@ -134,9 +134,6 @@ BOARD_QTI_DYNAMIC_PARTITIONS_PARTITION_LIST := system product odm system_ext ven
 TARGET_SYSTEM_PROP += $(DEVICE_PATH)/system.prop
 TARGET_VENDOR_PROP += $(DEVICE_PATH)/vendor.prop
 
-# Custom theme
-TW_CUSTOM_THEME := $(DEVICE_PATH)/recovery/root/theme/ui
-
 # Recovery
 BOARD_HAS_LARGE_FILESYSTEM := true
 TARGET_RECOVERY_PIXEL_FORMAT := RGBX_8888
@@ -153,7 +150,7 @@ BUILD_BROKEN_ELF_PREBUILT_PRODUCT_COPY_FILES := true
 BUILD_BROKEN_MISSING_REQUIRED_MODULES := true # may not really be needed
 
 # Configuration
-TW_THEME := landscape_hdpi
+TW_THEME := portrait_hdpi
 TARGET_SCREEN_WIDTH := 1080
 TARGET_SCREEN_HEIGHT := 2400
 RECOVERY_SDCARD_ON_DATA := true

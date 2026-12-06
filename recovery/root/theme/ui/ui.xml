@@ -10,7 +10,8 @@
 	</details>
 
 	<include>
-		<xmlfile name="portrait.xml"/>
+		<xmlfile name="p
+			landscape.xml"/>
 	</include>
 
 	<resources>
